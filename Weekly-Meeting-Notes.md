@@ -41,4 +41,6 @@ As for eval: we have some protection due to running in an iframe. We should cons
 
 ### Planning session at the SF All-Hands?
 
+#### Conclusion
+
 Yes!
