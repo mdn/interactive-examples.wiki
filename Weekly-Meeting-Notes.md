@@ -5,6 +5,18 @@ https://github.com/mdn/interactive-examples/issues/33
 
 Should we include a custom build of https://modernizr.com/download?setclasses or should we roll our own that we build up over time as we need extra checks?
 
+#### Conclusion
+
+Let's not use modernizr. It's too big, and since we'd need a customised version for each page, we wouldn't get a lot of reuse. Instead we should do feature detection ourselves, making the code to do feature detection part of the contribution workflow for pages.
+
+For UX here, the proposal is:
+
+1. if no syntax variants displayed are supported by the current browser, then show a static page
+2. if all syntax variants displayed are supported by the current browser, use the live editor
+3. if some but not all syntax variants displayed are supported by the current browser, use the live editor but display a note saying that not all examples may work properly in the current browser.
+
+(3) is optional, depending on how difficult it is. Schalk will investigate this and make a recommendation.
+
 ### Typing "while(1){}" then clicking "Run" hangs the browser
 https://github.com/mdn/interactive-examples/issues/50
 
@@ -17,4 +29,16 @@ I am thinking one of three things:
 4.1 Is there a way to use CodeMirror to execute the function safely
 4.2 We find a way to not use eval but instead use .call or something safer
 
+#### Conclusion
+
+jsfiddle does not protect against infinite loops, codepen does. We should look into protecting against this, but it's not a blocker.
+
+Using a heuristic (like killing the script after a few seconds) is probably more robust than a linter.
+
+Schalk will talk to Piotr (jsfiddle author) to get his opinion.
+
+As for eval: we have some protection due to running in an iframe. We should consider using the sandbox attribute. Code Mirror won't help us here.
+
 ### Planning session at the SF All-Hands?
+
+Yes!
