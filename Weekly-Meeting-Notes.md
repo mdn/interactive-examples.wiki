@@ -16,3 +16,5 @@ I am thinking one of three things:
 4. This seems more serious to me, we are using eval. I am kinda uncomfortable with it so I am thinking:
 4.1 Is there a way to use CodeMirror to execute the function safely
 4.2 We find a way to not use eval but instead use .call or something safer
+
+### Planning session at the SF All-Hands?
