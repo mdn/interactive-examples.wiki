@@ -1,5 +1,30 @@
 ## 13 June 2017
 
+Decide on whether we want to include vendor prefixes in the CSS examples or stick to final implementations of the specification. This does not relate to which examples we will include but, relates to showing the live code editor based on CSS property support.
+
+The current feature detection solution implemented for when we will show the live code editor is based on the following:
+https://github.com/mdn/interactive-examples/blob/master/js/mce-utils.js#L9
+
+Currently, if for example the browser does not have `tmpElem.style.transform` for example, we will fall back to static examples. This means that we are showing/hiding based on the overall CSS property, and not on a more granular basis.
+
+* Is this sufficient?
+* For some of the CSS properties we can use the same technique and be more granular but, it is not a one size fits all. Should we call this good enough for the first release, and research more on this for a future update?
+
+> 3. if some but not all syntax variants displayed are supported by the current browser, use the live editor but display a note saying that not all examples may work properly in the current browser.
+
+The non-granular aspect described above, means that we will not be able to support point 3 above. It was marked as optional so, I guess we just need to make a call.
+
+Do we want to exclude certain versions of browsers completely from the live editor and just fallback to static examples by default?
+
+### Sample pages
+
+Here are two example pages that I have put up on MDN for review and testing:
+CSS: https://developer.mozilla.org/en-US/docs/User:schalkneethling:transform
+JS: https://developer.mozilla.org/en-US/docs/User:schalkneethling:push
+
+
+## 13 June 2017
+
 ### Conditionally show live examples based on feature detection
 https://github.com/mdn/interactive-examples/issues/33
 
