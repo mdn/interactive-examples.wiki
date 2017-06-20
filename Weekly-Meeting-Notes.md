@@ -1,5 +1,7 @@
 ## 20 June 2017
 
+### Feature detection/unsupported features
+
 Decide on whether we want to include vendor prefixes in the CSS examples or stick to final implementations of the specification. This does not relate to which examples we will include but, relates to showing the live code editor based on CSS property support.
 
 The current feature detection solution implemented for when we will show the live code editor is based on the following:
@@ -21,6 +23,12 @@ Do we want to exclude certain versions of browsers completely from the live edit
 Here are two example pages that I have put up on MDN for review and testing:
 CSS: https://developer.mozilla.org/en-US/docs/User:schalkneethling:transform
 JS: https://developer.mozilla.org/en-US/docs/User:schalkneethling:push
+
+### Move this meeting?
+
+To Wednesdays?
+
+### Workshop/demo in SF?
 
 
 ## 13 June 2017
