@@ -16,7 +16,15 @@ Currently, if for example the browser does not have `tmpElem.style.transform` fo
 
 The non-granular aspect described above, means that we will not be able to support point 3 above. It was marked as optional so, I guess we just need to make a call.
 
+#### Conclusion
+
+For the first release we will show the live editor if the main CSS property being demonstrated is supported. If it is not, we will fallback to static code examples.
+
 Do we want to exclude certain versions of browsers completely from the live editor and just fallback to static examples by default?
+
+#### Conclusion
+
+Feature detection should already take care of this.
 
 ### Sample pages
 
@@ -24,12 +32,22 @@ Here are two example pages that I have put up on MDN for review and testing:
 CSS: https://developer.mozilla.org/en-US/docs/User:schalkneethling:transform
 JS: https://developer.mozilla.org/en-US/docs/User:schalkneethling:push
 
+#### Action items
+
+Stephanie and Will to play around with the demo pages and provide feedback via Github issues.
+
 ### Move this meeting?
 
-To Wednesdays?
+#### Conclusion
+
+Yup, let's do it.
 
 ### Workshop/demo in SF?
 
+#### Conclusion
+
+Most definitely. Will to schedule a time etc. This might be useful in this regard:
+https://public.etherpad-mozilla.org/p/June_All-Hands_-_Dev_Teams
 
 ## 13 June 2017
 
