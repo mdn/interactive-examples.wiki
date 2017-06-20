@@ -1,4 +1,4 @@
-## 13 June 2017
+## 20 June 2017
 
 Decide on whether we want to include vendor prefixes in the CSS examples or stick to final implementations of the specification. This does not relate to which examples we will include but, relates to showing the live code editor based on CSS property support.
 
