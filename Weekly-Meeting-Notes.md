@@ -16,6 +16,8 @@ Detailed feedback from All-Hands:
 * CSS looks like a series of rules
 * Tooltip, or links to docs?
 * JS: disable "Reset" unless needed?
+* text overflow in output
+* should avoid horizontal scrollbars
 
 ## 20 June 2017
 
