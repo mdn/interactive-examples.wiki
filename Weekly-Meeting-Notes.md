@@ -19,6 +19,44 @@ Detailed feedback from All-Hands:
 * text overflow in output
 * should avoid horizontal scrollbars
 
+### Notes
+
+#### Release blockers
+
+* AWS: https://github.com/mdn/interactive-examples/issues/54 is still a clear blocker for release. Will: ask Kadir to ensure that we have people to work on this.
+* Instrumentation: https://github.com/mdn/interactive-examples/issues/55. Stephanie has made some suggestions for things to instrument. Will: ask Kadir to add to this list. Schalk can work on adding support for this, and can add more things as they come up.
+* Style/design review: https://github.com/mdn/interactive-examples/issues/68, but also raised in SF testing. Stephanie will take a day this week to do a full design review, with an eye to the new design.
+
+#### Making the CSS editable
+
+We talked about proposed options to make the CSS more obviously editable. The feeling is that we should not make any big changes now (like expanding the editor for the selected row). We should look at smaller tweaks within the existing design. This can be done as part of the design review.
+
+#### Detailed All-Hands feedback
+
+There are UX things in here that need to be fixed but should be small in scope. There are some other "nice to have" things that aren't blockers. Agreed that CSS transitions would be really nice to have, and probably easy to add. Agreed that linking to docs is not needed and not obviously desirable either.
+
+Will will file bugs for anything that looks like we might want to do it.
+
+#### Release plan
+
+We don't necessarily need to A/B test, if all we are concerned about is page load time. We can start with a beta test, and measure page load using that.
+
+Proposal:
+
+(1) start with beta test, along with a blog post so people know about it.
+
+(2) In the beta test, we could also have either:
+* a very short survey "(1) did you like it? (2) why?"
+* just a "did you like it" question.
+The model for this is the compat table redesign, which got some useful feedback this way.
+Out feeling was that a survey might be better (if people don't like it, it would be helpful to get some idea why (broken? slow? unituitive?)).
+
+For beta, we need the design updates, but not necessarily the AWS work, as our beta testing population is so much smaller than release.
+
+One issue is that there's no mechanism for waffling macros. Stephanie will think about that.
+
+
+
 ## 20 June 2017
 
 ### Feature detection/unsupported features
