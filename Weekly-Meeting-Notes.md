@@ -52,8 +52,8 @@ Proposal:
 (2) In the beta test, we could also have either:
 * a very short survey "(1) did you like it? (2) why?"
 * just a "did you like it" question.
-The model for this is the compat table redesign, which got some useful feedback this way.
 
+The model for this is the compat table redesign, which got some useful feedback this way.
 Our feeling was that a survey might be better (if people don't like it, it would be helpful to get some idea why (broken? slow? unituitive?)).
 
 For beta, we need the design updates, but not necessarily the AWS work, as our beta testing population is so much smaller than release.
