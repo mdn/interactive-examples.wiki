@@ -1,3 +1,16 @@
+## 5 July 2017
+
+### Agenda
+
+Release blockers:
+* https://github.com/mdn/interactive-examples/issues/54
+* https://github.com/mdn/interactive-examples/issues/55
+* https://github.com/mdn/interactive-examples/issues/68
+
+UX/visual design review?
+
+Making CSS more obviously editable.
+
 ## 20 June 2017
 
 ### Feature detection/unsupported features
