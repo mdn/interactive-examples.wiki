@@ -11,6 +11,12 @@ UX/visual design review?
 
 Making CSS more obviously editable.
 
+Detailed feedback from All-Hands:
+* transitions for CSS editor?
+* CSS looks like a series of rules
+* Tooltip, or links to docs?
+* JS: disable "Reset" unless needed?
+
 ## 20 June 2017
 
 ### Feature detection/unsupported features
