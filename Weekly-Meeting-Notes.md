@@ -37,6 +37,10 @@ There are UX things in here that need to be fixed but should be small in scope. 
 
 Will will file bugs for anything that looks like we might want to do it.
 
+#### More user testing
+
+Kadir wants to schedule some more user testing. We should not do this until the design updates have been made.
+
 #### Release plan
 
 We don't necessarily need to A/B test, if all we are concerned about is page load time. We can start with a beta test, and measure page load using that.
