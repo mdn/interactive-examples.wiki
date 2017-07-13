@@ -1,3 +1,23 @@
+## 13 July 2017
+
+### AWS
+
+Schalk to send email to John, Ryan, and Josh to discuss implementation and timelines.
+Email sent: https://github.com/mdn/interactive-examples/issues/54#issuecomment-315133879
+
+### GA Instrumentation
+
+Items to implement are those mentioned by Stephanie here:
+https://github.com/mdn/interactive-examples/issues/55#issuecomment-305278360
+
+The copy/paste event tracking is an optional, nice to have.
+
+### UI/UX Review
+
+Schalk and Stephanie will continue doing a review of the live editors, especially the CSS editor, in order to identify and implement improvements. During the week of 17-21 July 2017, we will look at setting up a couple of user testing sessions to get feedback on the work done by Stephanie and Schalk.
+
+Based on the feedback during these sessions, we will decide to either do another iteration or, launch the beta testing phase on developer.mozilla.org
+
 ## 5 July 2017
 
 ### Agenda
