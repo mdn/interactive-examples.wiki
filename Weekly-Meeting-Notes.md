@@ -6,7 +6,7 @@
 
 ### User testing
 
-Need to decide when/where to fit this into the flow. Probably makes more sense to wait until we get feedback from Brigade. Reason being, feedback from user testing now, might simply yield the same feedback that was received from All Hands.
+Need to decide when/where to fit this into the flow. Probably makes more sense to wait until we get feedback from Brigade. Reason being, feedback from user testing now, will be on an old design we will replace.
 
 ### Beta testing
 
