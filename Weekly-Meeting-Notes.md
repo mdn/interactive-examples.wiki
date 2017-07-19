@@ -26,7 +26,9 @@ We are going to hold of on full user testing until after receiving feedback from
 
 Kadir will run with organising candidates for user testing after the above. This is currently planned for the week of 31 July 2017.
 
-Schalk to look at dropping CodeMirror for the JS examples, and instead use Prism for both. If this proves to be more effort than it is worth, look at tweaking the Prism theme to make the display of highlighted fit the current MDN theme closer. 
+Schalk to look at dropping CodeMirror for the JS examples, and instead use Prism for both. If this proves to be more effort than it is worth, look at tweaking the Prism theme to make the display of highlighted fit the current MDN theme closer.
+
+Will will write a US for the next sprint for people to try out the code editors for *functional* problems, and also start a Discourse topic asking for people to try them out.
 
 ## 13 July 2017
 
