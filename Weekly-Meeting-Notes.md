@@ -1,3 +1,17 @@
+## 19 July 2017
+
+### Brigade Review and Feedback
+
+[Here is the brief I drew up for them](https://docs.google.com/document/d/1bQZm9BpHcbGnitmKR-2w_YVRT7SzV-xrAlf-vhtyrbA/edit) to use as a reference for review and feedback. We probably want to have this happen async, instead of delaying it just so everyone can be in the same room at the same time.
+
+### User testing
+
+Need to decide when/where to fit this into the flow. Probably makes more sense to wait until we get feedback from Brigade. Reason being, feedback from user testing now, might simply yield the same feedback that was received from All Hands.
+
+### Beta testing
+
+The is dependant on the above being done, and any work that leads from that.
+
 ## 13 July 2017
 
 ### AWS
