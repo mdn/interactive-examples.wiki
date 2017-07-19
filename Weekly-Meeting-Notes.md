@@ -12,6 +12,22 @@ Need to decide when/where to fit this into the flow. Probably makes more sense t
 
 The is dependant on the above being done, and any work that leads from that.
 
+## Notes
+
+* Have access to The Brigade for the next sprint
+* Have a meeting tomorrow to ask for visual and UX feedback on the interactive example editors
+* Will know when during the next sprint we can expect feedback from The Brigade
+
+Internal functional testing can be useful during the first week of the sprint. This should however not include anything visual, simply functional.
+
+We are going to hold of on full user testing until after receiving feedback from Brigade, and the feedback has been integrated into the editors.
+
+### Action Items
+
+Kadir will run with organising candidates for user testing after the above. This is currently planned for the week of 31 July 2017.
+
+Schalk to look at dropping CodeMirror for the JS examples, and instead use Prism for both. If this proves to be more effort than it is worth, look at tweaking the Prism theme to make the display of highlighted fit the current MDN theme closer. 
+
 ## 13 July 2017
 
 ### AWS
