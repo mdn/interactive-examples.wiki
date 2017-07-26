@@ -65,6 +65,10 @@ Regarding the CSS editor
 
 ![](https://d26dzxoao6i3hh.cloudfront.net/items/2u1J2V1X0r2X02213F32/unnamed.png?v=651a667c)
 
+## Schalk Neethling
+
+This has been resolved in https://github.com/mdn/interactive-examples/commit/a4e549a317ad7c3876a6fc7c0bf7a74e8593e66d
+
 > Additional observations:
 
 > * When the code lines are really long, they run off the right hand edge of the pre blocks. Could you fix this using something like white-space: pre-wrap ?
