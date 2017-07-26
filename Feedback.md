@@ -77,3 +77,9 @@ Regarding the CSS editor
 ## Suggested UI updates to CSS editor from The Brigade
 
 ![](https://s3.invisionapp-cdn.com/storage.invisionapp.com/boards/files/167568408.png?x-amz-meta-iv=1&x-amz-meta-ck=bdaac15f05e8295416348163c1c7ec4d&AWSAccessKeyId=AKIAJFUMDU3L6GTLUDYA&Expires=1504224000&Signature=LIx056upfPU%2B2tcifsUD82NYEZQ%3D)
+
+## Schalk Neethling
+
+In general this looks pretty good. The small blocks causing the code to wrap to multiple lines is probably not ideal.
+
+I am also wondering, this is only for one specific view of the editor. We do not always have as much horizontal space so, how would this play out if the layout is stacked with the code at the top and the output at the bottom?
