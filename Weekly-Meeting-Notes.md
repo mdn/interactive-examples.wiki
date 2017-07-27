@@ -1,3 +1,13 @@
+## 27 July 2017
+
+### Agenda
+
+* What's still blocking us from beta testing?
+* Dependency on article page redesign?
+* Brigade feedback (and feedback on the feedback)
+* User testing
+* Functional testing: had some good comments from Chris, let's get more testing via Discourse.
+
 ## 19 July 2017
 
 ### Brigade Review and Feedback
