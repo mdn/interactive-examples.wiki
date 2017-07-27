@@ -29,7 +29,14 @@ https://thebrigade.invisionapp.com/boards/FY3B4IYVEWGPZ/
 * I like the arrow much better than the border-left
 * I understand why they fade the non-selected options so much, but I think it's important that all options are readable if this is to work as a replacement for the existing static syntax examples
 * I much prefer the code to live in one line and not wrap. This means we should give it as much horizontal space as we can, as well as choose syntaxes that are short enough to fit.
-* I like the style the Brigade have for the caption "Try editing..." but I worry that by taking it out of the frame, it's less obvious what it applies to.
+
+### Eric Shepherd
+
+* I agree with Will that we need to always prioritize making sure the code doesn't unnecessarily wrap. We may need a way to control whether the horizontal layout is even used, in cases where the writer knows the code is wide. I have three ideas on this:
+  * First, we could let the writer specify in the macro that embeds the sample that the code is wide and the layout needs adjusting.
+  * Second, we could use an intelligent bit of JS to look at the width of the code and make that decision automatically.
+  * Third, and possibly most interestingly, we could reduce the scale of the box into which the results are rendered so that it takes up less space, allowing a click to open it full-scale in the vertical layout, or in a lightbox, or in some other way. This could be really helpful in many cases, including both the "wide code" and mobile scenarios.
+* Finding a way to highlight the current sample is important but Will's right that fading them like they currently show is making them hard to read. This is still documentation, so they need to be legible. What about putting a little brighter color border around the active box than the muted blue currently in use? Or using the triangle or another indicator to point at the active one, as shown (sort of) in one of the mockups.
 
 ## JS Editor
 
@@ -52,6 +59,10 @@ https://thebrigade.invisionapp.com/boards/FY3B4IYVEWGPZ/
 * Generic border style: `border: 2px solid #000;`
 * Gray hue: `background-color: #919191;`
 
+### Eric Shepherd
+
+* I assume the Reset button not being included in the vertical layout is just an omission from the mockup and not a design decision?
+
 ## Overall suggestions by The Brigade
 
 * Made the placement and styling of buttons consistent between the two editors (This is a UI/UX suggestion) 
@@ -59,3 +70,7 @@ https://thebrigade.invisionapp.com/boards/FY3B4IYVEWGPZ/
 * Suggested a hover state for active block of code
 * Suggested text wrapping within a block of code
 * Suggested colors for inactive and selected blocks of code
+
+### Eric Shepherd
+
+* If possible, we should try to make the wrapping of code somewhat appealing; traditionally, the second and subsequent lines of wrapped code are indented (ideally a visibly different amount than a usual single tab).
