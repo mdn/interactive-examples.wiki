@@ -9,6 +9,16 @@
 * User testing
 * Functional testing: had some good comments from Chris, let's get more testing via Discourse.
 
+## Action items
+
+### Schalk Neethling
+
+Implement colour palette - https://github.com/mdn/interactive-examples/issues/141
+Apply style changes for CSS editor - https://github.com/mdn/interactive-examples/issues/143
+Apply style changes for JS editor - https://github.com/mdn/interactive-examples/issues/144
+
+Move onto remaining issues listed here - https://github.com/mdn/interactive-examples/issues
+
 ## 19 July 2017
 
 ### Brigade Review and Feedback
