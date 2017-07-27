@@ -47,6 +47,13 @@ Doing this or the `for(;;) {}` will lock up the user's browser and eventually cr
 
 For this that is most likely overkill, and instead some user education will help.
 
+## William Bamberg
+
+This is similar to this bug https://github.com/mdn/interactive-examples/issues/50 which we decided not to fix, at least in the first version. If we did want to fix it, I can think of a couple of possible options:
+
+* the editor could eval the code in a worker and get the result back by message-passing. Code in the worker wouldn't get access to the document.
+* more radically, the whole editor UI, including the output box, could live in Kuma, and just use the iframe to eval the code, and get the result back by message passing
+
 > Also, when you’ve broken the UI, the reset button doesn’t fix it again? Should the reset button reload the iframe, rather than just resetting the UI, to get rid of any weird stuff the user may have done to it?
 
 ## Schalk Neethling
