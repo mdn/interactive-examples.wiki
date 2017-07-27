@@ -29,6 +29,7 @@ https://thebrigade.invisionapp.com/boards/FY3B4IYVEWGPZ/
 * I like the arrow much better than the border-left
 * I understand why they fade the non-selected options so much, but I think it's important that all options are readable if this is to work as a replacement for the existing static syntax examples
 * I much prefer the code to live in one line and not wrap. This means we should give it as much horizontal space as we can, as well as choose syntaxes that are short enough to fit.
+* I like the style the Brigade have for the caption "Try editing..." but I worry that by taking it out of the frame, it's less obvious what it applies to.
 
 ## JS Editor
 
