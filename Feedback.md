@@ -67,7 +67,21 @@ Regarding the CSS editor
 > Some observations(transform example specifically):
 
 > * The rotate 3D option doesn’t seem to animate
+
+## William Bamberg
+
+We should just remove this option.
+
+### Schalk Neethling
+
+Done - https://github.com/mdn/interactive-examples/pull/140
+
 > * The iframe needs to be taller, to get rid of the scrollbar 
+
+## William Bamberg
+
+Yes, we need to review sizes of things. This is somewhat tied to the article page redesign though.
+
 > * When you change a value and then press reset, the resetted text value jumps across to the left slightly (see attached screenshot)
 
 ![](https://d26dzxoao6i3hh.cloudfront.net/items/2u1J2V1X0r2X02213F32/unnamed.png?v=651a667c)
@@ -80,10 +94,31 @@ This has been resolved in https://github.com/mdn/interactive-examples/commit/a4e
 
 > * When the code lines are really long, they run off the right hand edge of the pre blocks. Could you fix this using something like white-space: pre-wrap ?
 > * As a related issue, when you start to edit longer code lines the reset button appears over the top of the example, making it hard to see some of the line you are editing.
+
+## William Bamberg
+
+I've filed https://github.com/mdn/interactive-examples/issues/135 for this.
+
 > * To save the problem of the code example being really tall on the page (as with the transform example), could you have the list of examples to choose from set at a fixed height and have it scrolling to make them all accessible?
+
+## William Bamberg
+
+I want all the options to be visible without any scrolling.
+
 > * It seems weird the arrow that marks the currently selected code snippet being on the right hand side of the block and not pointing at it. I guess the point is that it’s pointing at the resulting output. Do we need it at all? Could we not just reduce the opacity on all the block slightly, and have the selected one at full opacity, or something?
+
+## William Bamberg
+
+It sounds from this and some of your other comments that you are getting the top/bottom layout, where the code choices sit above the output. We hope that after the article page redesign, for most browser widths people will get the side/side layout, which is IMO much better: http://imgur.com/a/X2LQ2.
+
+I agree that we should hide the arrow for the top/bottom layout: https://github.com/mdn/interactive-examples/issues/137.
+
 > * The background-image examples don’t make much sense. I’m assuming they’re not finished?
 > * The border image examples with linear gradients are quite hard to understand. Makes me wonder if more explanation is needed, or if they need to be simplified.
+
+## William Bamberg
+
+As I said, we need more work on the actual content, we're mostly concentrating on the editor at the moment.
 
 ## Suggested UI updates to CSS editor from The Brigade
 
