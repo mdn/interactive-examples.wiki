@@ -38,6 +38,18 @@ https://thebrigade.invisionapp.com/boards/FY3B4IYVEWGPZ/
   * Third, and possibly most interestingly, we could reduce the scale of the box into which the results are rendered so that it takes up less space, allowing a click to open it full-scale in the vertical layout, or in a lightbox, or in some other way. This could be really helpful in many cases, including both the "wide code" and mobile scenarios.
 * Finding a way to highlight the current sample is important but Will's right that fading them like they currently show is making them hard to read. This is still documentation, so they need to be legible. What about putting a little brighter color border around the active box than the muted blue currently in use? Or using the triangle or another indicator to point at the active one, as shown (sort of) in one of the mockups.
 
+### shobson
+
+* I would prefer not to have a scroll bar. That's not always possible though so I like the scroll bar on the left. (Not sure it's technically possible but worth a try.)
+* I don't like the thick border on the left.
+* I agree the faded ones are too faded.
+* I think the border next to the faded ones should also be faded, not higher contrast.
+* The side by side gives the output too much space at the expense of the code, which is the important part.
+* We should use `#333` instead of `#000` to match kuma.
+* The CSS does not have or need a run button (and why is it in the horizontal one and not the vertical one ?!?)
+* We should still remove the arrow from the vertical layout.
+* By moving the "Try editing the selected example, or select a different example:" text out of the iframe we could style it and translate it using kuma or kumascript \o/ However, I think it takes up too much space as they have proposed. I'm still not 100% happy with the wording either. (View the invisionapp mockups to see it)
+
 ## JS Editor
 
 ## Vertical layout
@@ -62,6 +74,11 @@ https://thebrigade.invisionapp.com/boards/FY3B4IYVEWGPZ/
 ### Eric Shepherd
 
 * I assume the Reset button not being included in the vertical layout is just an omission from the mockup and not a design decision?
+
+### shobson
+
+* It does not make sense to move the JS to a side-by-side display on larger screens, we should just use the vertical layout all the time.
+* I like that the border matches the border of the currently selected CSS example.
 
 ## Overall suggestions by The Brigade
 
