@@ -9,15 +9,26 @@
 * User testing
 * Functional testing: had some good comments from Chris, let's get more testing via Discourse.
 
-## Action items
+### Notes
 
-### Schalk Neethling
+* What's still blocking us from beta testing?
+    * updating the designs with the Brigade's recommendations (see below)
+    * user testing, and updating with results
+    * ** not* AWS work
 
-Implement colour palette - https://github.com/mdn/interactive-examples/issues/141
-Apply style changes for CSS editor - https://github.com/mdn/interactive-examples/issues/143
-Apply style changes for JS editor - https://github.com/mdn/interactive-examples/issues/144
+* Brigade feedback: Schalk will implement the Brigade's feedback
+    * Implement colour palette - https://github.com/mdn/interactive-examples/issues/141
+    * Apply style changes for CSS editor - https://github.com/mdn/interactive-examples/issues/143
+    * Apply style changes for JS editor - https://github.com/mdn/interactive-examples/issues/144
 
-Move onto remaining issues listed here - https://github.com/mdn/interactive-examples/issues
+* User testing
+    * Kadir will schedule some interview for Wed/Thu next week. Aim for 5 successful interviews. We need 2 people to run each.
+
+* Beta testing
+    * Will will get started on a plan for beta testing: which pages to test, how to get feedback
+
+* Functional testing
+    * Will will ask in Discourse for more functional testing.
 
 ## 19 July 2017
 
