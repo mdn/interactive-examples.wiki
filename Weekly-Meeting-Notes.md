@@ -5,7 +5,7 @@
 * What's still blocking us from beta testing?
 * Dependency on article page redesign?
 * Brigade feedback (and feedback on the feedback)
-** I have made some consolidations https://github.com/mdn/interactive-examples/wiki/Feedback and https://github.com/mdn/interactive-examples/wiki/Revised-feedback-from-The-Brigade
+(** Schalk ~ I have made some consolidations https://github.com/mdn/interactive-examples/wiki/Feedback and https://github.com/mdn/interactive-examples/wiki/Revised-feedback-from-The-Brigade)
 * User testing
 * Functional testing: had some good comments from Chris, let's get more testing via Discourse.
 
