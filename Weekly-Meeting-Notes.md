@@ -1,3 +1,7 @@
+## 3 August 2017
+
+* Reviewing the Brigades UX work
+
 ## 27 July 2017
 
 ### Agenda
