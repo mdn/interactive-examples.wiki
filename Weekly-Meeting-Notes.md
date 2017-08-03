@@ -6,6 +6,8 @@
 
 * Reviewing the Brigades UX work: what do we think?
 
+* Scheduling user testing
+
 ## 27 July 2017
 
 ### Agenda
