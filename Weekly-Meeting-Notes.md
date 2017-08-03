@@ -1,6 +1,10 @@
 ## 3 August 2017
 
-* Reviewing the Brigades UX work
+* Status:
+    * Schalk updated the editors with the last set of Brigade feedback
+    * AWS hosting is done(?)
+
+* Reviewing the Brigades UX work: what do we think?
 
 ## 27 July 2017
 
