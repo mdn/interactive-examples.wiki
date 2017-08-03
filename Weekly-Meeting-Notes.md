@@ -4,7 +4,7 @@
 
 * Status:
     * Schalk updated the editors with the last set of Brigade feedback
-    * AWS hosting is done(Yes, this is done)
+    * AWS hosting is done
 
 * Reviewing the Brigades UX work: what do we think?
 
