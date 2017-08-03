@@ -10,8 +10,8 @@
 
 ## Action Items
 
-Schalk will update staging pages to load iframe content from S3
-Move reset button to header for CSS examples
+* Schalk: Update staging pages to load iframe content from S3
+* Schalk: Move reset button to header for CSS examples
 
 ## 27 July 2017
 
