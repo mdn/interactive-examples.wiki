@@ -1,5 +1,7 @@
 ## 3 August 2017
 
+### Agenda
+
 * Status:
     * Schalk updated the editors with the last set of Brigade feedback
     * AWS hosting is done(Yes, this is done)
@@ -8,8 +10,34 @@
 
 * Scheduling user testing
 
+### Meeting notes
+
+#### Reviewing the Brigade's review
+
+* "CSS"/"Output" buttons: these serve 2 potential purposes: (1) as Julia said, to help people understand what the editor is and does, and (2) as Stephanie said, to actually hide the output when the example code is too long to fit. We felt that it's not very effective at (1), but we should consider having to solve (2). In this case it might just be one button, "Hide output"/"Show output". But before we decide to do this, let's see whether we do actually have lots of too-long examples.
+
+* we like having the heading "CSS Demo: Transform Effects" in the editor box instead of above it. We're not sure about the wording. We quite like the dog, and should consider using the Zilla font?
+
+* if we have the heading inside the editor box, then we also like having the Reset button at the top, on the right hand side.
+
+* Copy button: copying is an important use case, but the menu is quite obtrusive and obscures the option above. Can we user test this to see if it's still needed, or if people can figure it out?
+
+* arrow: we like the old arrow, and we like the placement of the arrow outside the box. User test the current implementation
+
+* colors and check mark: start with the current blue and no check mark. Apply green (and check mark) after the user has edited (if the edit is valid of course, otherwise apply orange)
+
+#### Mobile
+
+For mobile, should we use "hide/show output", or stack code and output? We should user test. But this should not block release, because mobile usage is a small part of our total traffic and we are not yet set up to do user testing on mobile.
+
+#### User testing plan
+
+Plan for user testing no earlier than Wednesday next week. Everyone will tell Kadir their availability so we can set up some interviews.
+
 ## Action Items
 
+* Will: file a bug for scrollbars appearing in CSS choices
+* Will: file some bugs for Brigade UX comments
 * Schalk: Update staging pages to load iframe content from S3
 * Schalk: Move reset button to header for CSS examples
 
