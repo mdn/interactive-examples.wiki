@@ -2,11 +2,15 @@
 
 * Status:
     * Schalk updated the editors with the last set of Brigade feedback
-    * AWS hosting is done(?)
+    * AWS hosting is done(Yes, this is done)
 
 * Reviewing the Brigades UX work: what do we think?
 
 * Scheduling user testing
+
+## Action Items
+
+Schalk will update staging pages to load iframe content from S3
 
 ## 27 July 2017
 
