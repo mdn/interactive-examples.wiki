@@ -1,7 +1,7 @@
 ## JavaScript Editor
 
 * [ ] Setup three pages for user testing using S3 URL [[issue](https://github.com/mdn/interactive-examples/issues/173)]
-* [ ] Update headlines to use new style and wording [[issue](https://github.com/mdn/interactive-examples/issues/174)]
+* [x] Update headlines to use new style and wording [[issue](https://github.com/mdn/interactive-examples/issues/174)]
 * [ ] Add dino head to main title [[issue](https://github.com/mdn/interactive-examples/issues/175)]
 * [ ] Fix iframe sizing [[issue](https://github.com/mdn/interactive-examples/issues/142)]
 * [ ] Implement one example of conditionally showing the editor based on feature detection [[issue](https://github.com/mdn/interactive-examples/issues/176)]
@@ -9,7 +9,7 @@
 ## CSS Editor
 
 * [ ] Setup three pages for user testing using S3 URL [[issue](https://github.com/mdn/interactive-examples/issues/173)]
-* [ ] Update headlines to use new style and wording [[issue](https://github.com/mdn/interactive-examples/issues/174)]
+* [x] Update headlines to use new style and wording [[issue](https://github.com/mdn/interactive-examples/issues/174)]
 * [ ] Add dino head to main title [[issue](https://github.com/mdn/interactive-examples/issues/175)]
 * [ ] Fix iframe sizing [[issue](https://github.com/mdn/interactive-examples/issues/142)]
 
