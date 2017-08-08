@@ -20,3 +20,4 @@
 * [ ] Should we add the bold variant of the Zilla font and use it for headings? [[issue](https://github.com/mdn/interactive-examples/issues/179)]
 * [ ] Overall code cleanup
 * [ ] Complete initial user testing and collect feedback
+* [ ] Implement beta waffle in kuma
