@@ -5,6 +5,7 @@
 * [ ] Add dino head to main title [[issue](https://github.com/mdn/interactive-examples/issues/175)]
 * [ ] Fix iframe sizing [[issue](https://github.com/mdn/interactive-examples/issues/142)]
 * [ ] Implement one example of conditionally showing the editor based on feature detection [[issue](https://github.com/mdn/interactive-examples/issues/176)]
+* [ ]  Fix missing semicolon on Array.push example
 
 ## CSS Editor
 
