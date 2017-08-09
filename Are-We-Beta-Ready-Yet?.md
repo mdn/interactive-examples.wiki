@@ -5,7 +5,7 @@
 * [ ] Add dino head to main title [[issue](https://github.com/mdn/interactive-examples/issues/175)]
 * [ ] Fix iframe sizing [[issue](https://github.com/mdn/interactive-examples/issues/142)]
 * [ ] Implement one example of conditionally showing the editor based on feature detection [[issue](https://github.com/mdn/interactive-examples/issues/176)]
-* [ ]  Fix missing semicolon on Array.push example
+* [ ]  Fix missing semicolon on Array.push example [[issue](https://github.com/mdn/interactive-examples/issues/183)]
 
 ## CSS Editor
 
@@ -13,8 +13,8 @@
 * [x] Update headlines to use new style and wording [[issue](https://github.com/mdn/interactive-examples/issues/174)]
 * [ ] Add dino head to main title [[issue](https://github.com/mdn/interactive-examples/issues/175)]
 * [ ] Fix iframe sizing [[issue](https://github.com/mdn/interactive-examples/issues/142)]
-* [ ] Make top/right/bottom borders 2px and ensure contrast is optimal
-* [ ] Revisit scrollbars on individual CSS options to ensure there is no overlap, or obscuring of content.
+* [ ] Make top/right/bottom borders 2px and ensure contrast is optimal [[issue](https://github.com/mdn/interactive-examples/issues/184)]
+* [ ] Revisit scrollbars on individual CSS options to ensure there is no overlap, or obscuring of content. [[issue](https://github.com/mdn/interactive-examples/issues/181)]
 
 ## General/Questions
 
