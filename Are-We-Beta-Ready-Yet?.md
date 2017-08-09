@@ -13,6 +13,7 @@
 * [x] Update headlines to use new style and wording [[issue](https://github.com/mdn/interactive-examples/issues/174)]
 * [ ] Add dino head to main title [[issue](https://github.com/mdn/interactive-examples/issues/175)]
 * [ ] Fix iframe sizing [[issue](https://github.com/mdn/interactive-examples/issues/142)]
+* [ ] Make top/right/bottom borders 2px and ensure contrast is optimal
 
 ## General/Questions
 
