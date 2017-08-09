@@ -14,6 +14,7 @@
 * [ ] Add dino head to main title [[issue](https://github.com/mdn/interactive-examples/issues/175)]
 * [ ] Fix iframe sizing [[issue](https://github.com/mdn/interactive-examples/issues/142)]
 * [ ] Make top/right/bottom borders 2px and ensure contrast is optimal
+* [ ] Revisit scrollbars on individual CSS options to ensure there is no overlap, or obscuring of content.
 
 ## General/Questions
 
