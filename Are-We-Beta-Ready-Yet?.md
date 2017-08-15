@@ -9,6 +9,7 @@
 
 ## CSS Editor
 
+* [ ] Expanding field on CSS examples, distracting or beneficial [[issue](https://github.com/mdn/interactive-examples/issues/210)]
 * [ ] Setup three pages for user testing using S3 URL [[issue](https://github.com/mdn/interactive-examples/issues/173)]
 * [ ] Fix iframe sizing [[issue](https://github.com/mdn/interactive-examples/issues/142)]
 * [x] Update headlines to use new style and wording [[issue](https://github.com/mdn/interactive-examples/issues/174)]
