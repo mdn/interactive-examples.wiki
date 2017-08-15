@@ -20,7 +20,8 @@
 ## General/Questions
 
 * [ ] Should we experiment with copy to clipboard functionality for the CSS examples? [[issue](https://github.com/mdn/interactive-examples/issues/178)]
-* [ ] Implement beta waffle in kuma
+* [ ] Implement beta waffle on kuma [[issue](https://github.com/mdn/interactive-examples/issues/213)]
+* [ ] Functional testing pre-beta testing [[issue](https://github.com/mdn/interactive-examples/issues/212)]
 * [ ] Overall code cleanup
 * [x] Decide on browser support baseline [[issue](https://github.com/mdn/interactive-examples/issues/177)]
 * [x] Should we add the bold variant of the Zilla font and use it for headings? [[issue](https://github.com/mdn/interactive-examples/issues/179)]
