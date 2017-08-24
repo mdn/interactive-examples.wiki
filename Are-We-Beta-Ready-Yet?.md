@@ -4,15 +4,15 @@
 
 #### JavaScript
 
-* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.reduce()](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.reduce())
-* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.concat()](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.concat())
-* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.push()](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.push())
+* [Array.prototype.reduce()](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.reduce())
+* [Array.prototype.concat()](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.concat())
+* [Array.prototype.push()](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.push())
 
 #### CSS
 
-* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/background-color](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/background-color)
-* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/box-shadow](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/box-shadow)
-* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/transform](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/transform)
+* [background-color](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/background-color)
+* [box-shadow](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/box-shadow)
+* [transform](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/transform)
 
 * [x] Setup three pages for beta testing using S3 URL [[issue](https://github.com/mdn/interactive-examples/issues/211)]
 * [ ] Fix iframe sizing [[issue](https://github.com/mdn/interactive-examples/issues/142)]
