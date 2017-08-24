@@ -1,5 +1,19 @@
 ## JavaScript Editor
 
+### A/B Testing Pages
+
+#### JavaScript
+
+* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.reduce()](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.reduce())
+* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.concat()](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.concat())
+* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.push()](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/Array.prototype.push())
+
+#### CSS
+
+* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/background-color](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/background-color)
+* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/box-shadow](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/box-shadow)
+* [https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/transform](https://developer.mozilla.org/en-US/docs/Experiment:InteractiveEditor/transform)
+
 * [x] Setup three pages for beta testing using S3 URL [[issue](https://github.com/mdn/interactive-examples/issues/211)]
 * [ ] Fix iframe sizing [[issue](https://github.com/mdn/interactive-examples/issues/142)]
 * [x] Update headlines to use new style and wording [[issue](https://github.com/mdn/interactive-examples/issues/174)]
