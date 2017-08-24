@@ -1,3 +1,22 @@
+## 24 August 2017
+
+Discussed what's left before we can start beta testing: https://docs.google.com/document/d/11OKvBE7EWYmNBycYS0fRLv_hdnjnQLA5HkP5vlSSB2E/edit?ts=5995b29b#.
+
+* getting CSS and JS pages ready: fixing iframe sizes. Kuma PR is awaiting review: https://github.com/mozilla/kuma/pull/4379. After review, needs to be pushed, then we need to test the pages. We could perhaps finish testing the pages by Tuesday.
+
+* creating the survey: the survey Schalk has drafted looks good. Kadir had some feedback, but it shouldn't block.
+
+* integrating the survey: KumaScript PR awaiting review:
+https://github.com/mdn/kumascript/pull/291. This could be pushed by Monday. The survey will include the referrer and the user agent string, so we will be able to map responses onto browser types.
+
+* starting the A/B test: this also requires a production push. Once the push is made A/B testing starts automatically. So we will need 2 pushes: one to fix the pages and add the survey, then a second to start the A/B test, assuming the pages look good.
+
+* communicating: we need a Discourse post that we can link to from Twitter etc. Will can write this and Kadir will post, in case Will is still on PTO when we start.
+
+* GA instrumentation: we have everything we need here.
+
+The earliest we could start the best test is therefore Tuesday. This assumes that the pages look good after the Kuma PR is merged.
+
 ## 3 August 2017
 
 ### Agenda
