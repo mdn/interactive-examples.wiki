@@ -33,8 +33,8 @@
 
 ## General/Questions
 
-* [ ] Functional testing pre-beta testing [[issue](https://github.com/mdn/interactive-examples/issues/212)]
 * [ ] Overall code cleanup
+* [x] Functional testing pre-beta testing [[issue](https://github.com/mdn/interactive-examples/issues/212)]
 * [x] [Implement Traffic Cop](https://github.com/mozilla/kuma/pull/4384) for A/B testing
 * [x] Add link to survey
 * [x] Should we experiment with copy to clipboard functionality for the CSS examples? [[issue](https://github.com/mdn/interactive-examples/issues/178)]
