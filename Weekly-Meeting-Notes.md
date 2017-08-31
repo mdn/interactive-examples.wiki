@@ -1,3 +1,11 @@
+## 31 August 2017
+
+Beta test aka A/B test is now live!
+
+* Kadir is monitoring GA, especially page load. Currently waiting for us to get to statistical significance.
+* Schalk will ping jgmize about [gzipping](https://github.com/mdn/interactive-examples/issues/221).
+* Everyone will continue to monitor the [Discourse thread](https://discourse.mozilla.org/t/interactive-editors-in-beta/18548/) in case people need help.
+
 ## 24 August 2017
 
 Discussed what's left before we can start beta testing: https://docs.google.com/document/d/11OKvBE7EWYmNBycYS0fRLv_hdnjnQLA5HkP5vlSSB2E/edit?ts=5995b29b#.
