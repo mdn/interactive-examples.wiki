@@ -1,3 +1,17 @@
+## 6 September 2017
+
+### Status
+
+* Beta test aka A/B test is still live!
+* JS error reporting is now in production
+* Mark has added examples for ~50 JavaScript pages
+
+### Questions
+
+* any updates from survey?
+* any updates from GA data?
+* shall we ask Jeremie to switch to writing CSS interactive examples?
+
 ## 31 August 2017
 
 Beta test aka A/B test is now live!
