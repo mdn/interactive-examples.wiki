@@ -1,16 +1,15 @@
 ## 6 September 2017
 
-### Status
+### Beta testing status
 
-* Beta test aka A/B test is still live!
-* JS error reporting is now in production
+* Survey data is still very positive: 126/129 voted yes to see it on more pages.
+* GA data is currently not useful because the sample rate is too low. Kadir has filed https://github.com/mdn/interactive-examples/issues/269 for this, and will file a Bugzilla bug for it for John to fix. Thanks John for prioritizing this.
+* we have a bug, that the JSRef sidebar macro doesn't play nicely with the A/B testing framework: https://github.com/mdn/kumascript/issues/310. 
+
+### Example writing status
+
 * Mark has added examples for ~50 JavaScript pages
-
-### Questions
-
-* any updates from survey?
-* any updates from GA data?
-* shall we ask Jeremie to switch to writing CSS interactive examples?
+* Jeremie is working on example outcomes. Should he switch to working on interactive examples? Let's wait a bit, until we have page load times from GA. If page load times are bad, we won't be able to ship the editor for a while.
 
 ## 31 August 2017
 
