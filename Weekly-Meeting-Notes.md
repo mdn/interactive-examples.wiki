@@ -9,7 +9,7 @@
   * For JS (push): https://www.webpagetest.org/video/compare.php?tests=170914_MG_bf0fc056583b815683203a24b6caef84,170914_T6_e4345a69f3fac742e32e2593ec89b00b
 * A lot of "embedLiveSample Error" events (16k per day), should we be concerned?
 * Engagement so far for JS:
-  * 36,491 page views
+  * 32,862 page views
   * 5,191 clicked run
   * 3,273 edited
 * Engagement so far for CSS:
