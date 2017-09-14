@@ -12,7 +12,11 @@
 ** 36,491 page views
 ** 13,929 clicked run (38%)
 ** 3,275 edited (9%)
-
+* Engagement so far for CSS:
+** 10,184 page views
+** 30,495 selection
+** 3,319 edit
+** 1,031 copy
 ### Example writing status
 
 * 
