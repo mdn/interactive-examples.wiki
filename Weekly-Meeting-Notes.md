@@ -10,13 +10,13 @@
 * A lot of "embedLiveSample Error" events (16k per day), should we be concerned?
 * Engagement so far for JS:
   * 32,862 page views
-  * 5,191 clicked run
-  * 3,273 edited
+  * 5,191 clicked run (16%)
+  * 3,273 edited (10%)
 * Engagement so far for CSS:
   * 10,184 page views
-  * 4,185 selection
-  * 3,311 edit
-  * 721 copy
+  * 4,185 selection (41%)
+  * 3,311 edit (33%)
+  * 721 copy (7%)
 ### Example writing status
 
 * 
