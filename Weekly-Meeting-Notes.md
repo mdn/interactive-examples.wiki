@@ -4,7 +4,7 @@
 
 * Survey data is still very positive: 152/156 voted yes to see it on more pages.
 * GA data is still not useful. We're not yet sampling at 100% and won't until at least next Tuesday.
-* An alternative could be page load time data
+* An alternative could be Web page test data
   * For CSS (box-shadow): https://www.webpagetest.org/video/compare.php?tests=170914_MZ_a2872e2af5213ea648237b504164fbf2,170914_6F_f985652aac0c7087a7bada58b4d598ba
   * For JS (push): https://www.webpagetest.org/video/compare.php?tests=170914_MG_bf0fc056583b815683203a24b6caef84,170914_T6_e4345a69f3fac742e32e2593ec89b00b
 * A lot of "embedLiveSample Error" events (16k per day), should we be concerned?
