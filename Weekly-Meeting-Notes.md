@@ -1,3 +1,26 @@
+## 19 October 2017
+
+Schalk is back \o/.
+
+Our beta testing showed that the UX for the editor is great, but page load time is too slow.
+Priority is to get page load time good enough (~10% slower than without the editor). The work is mostly being tracked in this bug: https://github.com/mdn/interactive-examples/issues/283.
+
+Schalk has put together a document discussing our options here: https://docs.google.com/document/d/1UjVvIIEtqFZ9EXHPy1l2Fi1U19FG6U7KEsucODaBn7Q/edit?ts=59e8a427. We discussed this document in the meeting.
+
+There are three main options:
+
+1. make no dramatic changes, but try to make incremental performance improvements and see if we can get there this way.
+2. change the UX, so static samples are loaded by default, and the user can active edit mode.
+3. load the editor as part of the main page, rather than a remote iframe.
+
+The difficulty with (2) is that it changes the UX. Having spent so much time getting the UX right, we'd prefer not to do this.
+
+We discussed (3) in some detail. We want to keep the same contribution model as we currently have. So we discussed building the example sources as an npm package, the way we do for browser compat, and then having a KS macro fetch that and initialize the editor with it. We need to respect security concerns here though. We discussed perhaps running the JS examples in a node instance, rather than in the page.
+
+Proposal for the next sprint:
+  * work on (1), and check results using webpagetest. If it's good enough, ship.
+  * otherwise, do an analysis of what it would take to implement (3).
+
 ## 14 September 2017
 
 ### Beta testing status
