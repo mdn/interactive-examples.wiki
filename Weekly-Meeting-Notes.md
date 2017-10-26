@@ -1,3 +1,28 @@
+## 26 October 2017
+
+I have some more investigation into the performance of the editor itself. It is clear that the biggest challenge is the JavaScript examples, and the reason is clear. Here we are loading in a pretty large dependency we do not require for the CSS examples. There is however no way around it, as we have tried before, and quickly ran into all kinds of problems that CodeMirror solves.
+
+I have however switched to loading CodeMirror and the JavaScript mode dynamically at runtime using RequireJS, and this makes a noticeable difference in terms of perceived performance.
+
+I have also identified two other optimizations:
+
+1. Cache control headers are not being set, which means the static assets are not being cached by the browser. There is currently an issue here[1] to resolve this.
+2. RequireJS has an optimization tool that I will use to squeeze the last bit of performance gains out of this. I do not expect it to have that big of in impact in this specific scenario though.
+
+This brings me to a point where there really is not much that can be done to improve the performance of this piece of the puzzle. My attention therefore has now shifted from the interactive editor, to the MDN pages themselves. I am currently doing some exploratory testing to identify bottle necks, and items slowing us down overall.
+
+I am putting together a doc with what I have identified and possible next steps, and will share this with the team as soon as it is ready.
+
+With all of the above said, we should probably make a call with regards to rolling this out to a wider audience. We can wait, and work on improvements on the MDN pages or, we can ship it now.
+
+Shipping it now means:
+
+1. We get feedback from a much wider audience then before
+2. We can find out whether the performance impact of the editor is negatively impacting user experience
+3. We can continue to incrementally optimize the pages and push updates when they are ready, without feeling rushed.
+
+[1] https://github.com/mdn/interactive-examples/issues/311
+
 ## 19 October 2017
 
 Schalk is back \o/.
