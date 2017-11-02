@@ -1,3 +1,19 @@
+## 2 November 2017
+
+Schalk has a PR open on Kuma that will enable us to do page load tests with for an iframeless editor integration: https://github.com/mozilla/kuma/pull/4490. Another PR that has been merged is https://github.com/mozilla/kuma/pull/4491 but this won't have an impact yet due to https://github.com/mdn/interactive-examples/issues/311 still being open.
+
+There's also https://github.com/mdn/interactive-examples/issues/312 still open, which will affect page load times.
+
+Will did some performance analysis using webpagetest.org: https://docs.google.com/document/d/1aCFxMwomRT-sU2zwwcnM4TiOcZsDzkkCRbv9pbP-hPg/edit#.
+
+There's still a concern that Google will punish us for degrading page load times.
+
+Suggested way forward:
+
+* block on currently identified performance issues: https://github.com/mdn/interactive-examples/issues/312 and https://github.com/mdn/interactive-examples/issues/311.
+* once these are resolved, identify 10 high-traffic CSS pages and 10 high-traffic JS pages, and include the current editor implementation in them.
+* let the experiment run for 2-3 weeks, then check to see if page rank has been affected.
+
 ## 26 October 2017
 
 I have some more investigation into the performance of the editor itself. It is clear that the biggest challenge is the JavaScript examples, and the reason is clear. Here we are loading in a pretty large dependency we do not require for the CSS examples. There is however no way around it, as we have tried before, and quickly ran into all kinds of problems that CodeMirror solves.
