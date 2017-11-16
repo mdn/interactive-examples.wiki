@@ -1,3 +1,23 @@
+## 16 November 2017
+
+* All the in-flight performance fixes (https://github.com/mdn/interactive-examples/issues/312 and https://github.com/mdn/interactive-examples/issues/311) have landed.
+
+* The "frameless" prototype is now available at https://developer.mozilla.org//en-US/docs/Experiment:InteractiveEditor/Test.Array.prototype.reduce().
+
+Testing suggests that:
+
+* The iframed editor seems to be significantly better on page load than it was before the performance fixes. Current measurements have "visually complete" pretty close to the no-editor original version.
+
+* The frameless prototype is *not* significantly better on page load than the iframed version.
+
+The caveat on "visually complete" comparison is that it includes the time taken to display the page title, and we expect that to be improved soon. That will probably make the no-editor original version much quicker to reach "visually complete".
+
+Suggested way forward:
+
+* wbamberg will roll out the iframed editor on 10 CSS and 10 JS pages. We'll measure changes in some basic metrics after 2 weeks, and then decide whether to roll it out further.
+
+* We'll give up on the frameless version, at least for now. The performance benefits, if they exist at all, are not worth the rework that would be needed at this time.
+
 ## 2 November 2017
 
 Schalk has a PR open on Kuma that will enable us to do page load tests with for an iframeless editor integration: https://github.com/mozilla/kuma/pull/4490. Another PR that has been merged is https://github.com/mozilla/kuma/pull/4491 but this won't have an impact yet due to https://github.com/mdn/interactive-examples/issues/311 still being open.
