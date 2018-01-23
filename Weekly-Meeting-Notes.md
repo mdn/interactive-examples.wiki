@@ -1,7 +1,8 @@
 ## 23 January 2018
 
-* HTML prototype and user testing - Do we have a time schedule for this?
-* Based on the conversation via email, we can either:
+### HTML prototype and user testing - Do we have a time schedule for this?
+
+Based on the conversation via email, we can either:
 
 1. Wait another sprint so that I(Schalk) can get the "new" editor, build system etc. ready
 2. Explore a different option to prototype the HTML examples that do not depend on the work above
