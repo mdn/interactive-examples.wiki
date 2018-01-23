@@ -1,6 +1,14 @@
 ## 23 January 2018
 
-*
+* HTML prototype and user testing - Do we have a time schedule for this?
+* Based on the conversation via email, we can either:
+
+1. Wait another sprint so that I(Schalk) can get the "new" editor, build system etc. ready
+2. Explore a different option to prototype the HTML examples that do not depend on the work above
+
+One possible option might be to push a couple of hard coded HTML prototypes to the `gh-pages` branch of the repo. If we then have a macro that can load these pages into an iframe, we can embed them on demo MDN pages and get user testing underway much sooner. This will not block the other work mentioned but, does at a bit to the overall work load.
+
+Again, not a crisis, depending on other front-end work on MDN that might be coming down the pipe. Just something to be cognisant of.
 
 ## 16 November 2017
 
