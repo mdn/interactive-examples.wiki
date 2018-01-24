@@ -18,7 +18,7 @@ We should have prototypes for at least one HTML element, perhaps 2 or 3. Perhaps
 
 ## Questions we want to answer
 
-* tabs or tiles: we're not sure whether the HTML+CSS should be presented tabbed or tiled. We prefer tabs, but will anyone notice the CSS tab? We could test both variants, or could just test whether people notice the CSS tab.
+* tabs or tiles: we're not sure whether the HTML+CSS should be presented tabbed or tiled. We prefer tabs, but will anyone notice the CSS tab? We could test both variants, or could just test whether people notice the CSS tab (since we would prefer the tabbed variant, if it is usable).
 
 * buttons and button labels: will people understand what the buttons do? Should we display the output (a) on page load (as we do for CSS) or (b) only after clicking a button (as we do for JS). I feel (a), but we could see how people respond.
 
