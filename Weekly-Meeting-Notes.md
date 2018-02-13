@@ -18,7 +18,7 @@
 ### Minutes
 
 * **Standardise colour palette**: yes, let's do it!
-* **HTML editor**: PR is open. We need to get it merged before we can do user testing. We should be in good shape to do user testing in the next sprint. Need to write a screener this week to start recruiting people. Should we block merging on a proper code review? We can ask Stephanie, Jon Petto and Alex Gibson, but they have other things to do. Let's ask them, and Will will have a look and see if it seems risky to merge without a review, just in case they can't get to it in time.
+* **HTML editor**: PR is open. We need to get it merged before we can do user testing. We should be in good shape to do user testing in the next sprint. Need to write a screener this week to start recruiting people. Should we block merging on a proper code review? We can ask Stephanie, Jon Petto and Alex Gibson, but they have other things to do. Let's ask them, and Will will have a look and see if it seems risky to merge without a review, just in case they can't get to it in time. Let's aim to merge this week or next week, so we can user test in the upcoming sprint.
 * **Code reviews**: getting dev review for Schalk is going to be an ongoing issue.
 * **CSS examples**: Will is going to assess where we are and how much is left.
 * **Improving the way we handle non-support for CSS examples**: Will will email a strawman to Schalk about how we might do this.
