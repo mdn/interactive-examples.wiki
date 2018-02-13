@@ -1,5 +1,7 @@
 ## 13 February 2018
 
+### Agenda
+
 * Standardise colour palette used in interactive examples to match https://schalkneethling.github.io/mdn-fiori/patterns/variables/#colours
 * HTML editor status and next steps
 * Code reviews
@@ -12,11 +14,27 @@
   * Published as an `npm` module and then used inside the interactive-examples repo
   * Possible names `mdn-examples-maker`, `example-o-rama`, `bob`, `mdn-wed-docs-examples-builder`, `mdn-examples-builder`, `cookie-cutter`
   * Any objections?
-* hooks for JS in the CSS examples
 
-## Action items
+### Minutes
+
+* **Standardise colour palette**: yes, let's do it!
+* **HTML editor**: PR is open. We need to get it merged before we can do user testing. We should be in good shape to do user testing in the next sprint. Need to write a screener this week to start recruiting people. Should we block merging on a proper code review? We can ask Stephanie, Jon Petto and Alex Gibson, but they have other things to do. Let's ask them, and Will will have a look and see if it seems risky to merge without a review, just in case they can't get to it in time.
+* **Code reviews**: getting dev review for Schalk is going to be an ongoing issue.
+* **CSS examples**: Will is going to assess where we are and how much is left.
+* **Improving the way we handle non-support for CSS examples**: Will will email a strawman to Schalk about how we might do this.
+* **Style guidelines for CSS (and more?)**: Schalk is working on a set of guidelines for this. We should make sure our contributors know about it.
+* **Intent to decouple the builder from the examples repo**: let's do it!
+
+### Actions
 
 * Schalk - Add mention about the colour palette to the CSS contribution docs
+* Will - review the HTML PR to check (1) it's good enough for user testing and (2) to assess the risk of merging without a proper dev review.
+* Kadir - write a screener for the HTML editor user testing
+* Schalk - ask devs to review the HTML editor PR
+* Will - assess how much work is left for the CSS examples
+* Will - write a strawman for how to handle non-support of CSS properties/values/things
+* Schalk - make sure our contribution docs link to style guidelines, editor configs
+* Will - write a user story for HTML editor user testing
 
 ## 23 January 2018
 
