@@ -12,6 +12,7 @@
   * Published as an `npm` module and then used inside the interactive-examples repo
   * Possible names `mdn-examples-maker`, `example-o-rama`, `bob`, `mdn-wed-docs-examples-builder`, `mdn-examples-builder`, `cookie-cutter`
   * Any objections?
+* hooks for JS in the CSS examples
 
 ## 23 January 2018
 
