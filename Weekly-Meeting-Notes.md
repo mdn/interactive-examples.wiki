@@ -14,6 +14,10 @@
   * Any objections?
 * hooks for JS in the CSS examples
 
+## Action items
+
+* Schalk - Add mention about the colour palette to the CSS contribution docs
+
 ## 23 January 2018
 
 ### HTML prototype and user testing - Do we have a time schedule for this?
