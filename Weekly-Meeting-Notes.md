@@ -6,6 +6,12 @@
 * CSS examples: what's left?
 * Improving the way we handle non-support for CSS examples
 * Style guidelines for CSS (and more?)
+* Intent to decouple the builder from the examples repo.
+  * It is getting more and more complex and *really* needs tests
+  * I feel it would be best for it to live in its own repo, with its own set of tests
+  * Published as an `npm` module and then used inside the interactive-examples repo
+  * Possible names `mdn-examples-maker`, `example-o-rama`, `bob`, `mdn-wed-docs-examples-builder`, `mdn-examples-builder`, `cookie-cutter`
+  * Any objections?
 
 ## 23 January 2018
 
