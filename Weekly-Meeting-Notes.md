@@ -8,6 +8,7 @@
 * CSS examples: what's left?
 * Improving the way we handle non-support for CSS examples
 * Style guidelines for CSS (and more?)
+* Should we use CodePen for HTML examples?
 * Intent to decouple the builder from the examples repo.
   * It is getting more and more complex and *really* needs tests
   * I feel it would be best for it to live in its own repo, with its own set of tests
@@ -23,6 +24,7 @@
 * **CSS examples**: Will is going to assess where we are and how much is left.
 * **Improving the way we handle non-support for CSS examples**: Will will email a strawman to Schalk about how we might do this.
 * **Style guidelines for CSS (and more?)**: Schalk is working on a set of guidelines for this. We should make sure our contributors know about it.
+* **Should we use CodePen for HTML examples?** The CSS examples are special, but the HTML examples are quite a lot like embedded CodePens. Should we consider using this instead of building our own? Reasons against: it's not open source, and the contribution model would change to...we're not sure. Reasons for: we would not have the burden of continuing to develop and maintain it. We should also keep in mind: what would be the cost of switching to CodePen, if at some point we don't want to maintain our own editor any more? Conclusion: keep developing our own solution. We should be able to change in the future if we don't want to keep maintaining our own solution.
 * **Intent to decouple the builder from the examples repo**: let's do it!
 
 ### Actions
