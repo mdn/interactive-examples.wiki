@@ -1,7 +1,10 @@
 ## 13 February 2018
 
 * Standardise colour palette used in interactive examples to match https://schalkneethling.github.io/mdn-fiori/patterns/variables/#colours
-* You talking points go here :)
+* HTML editor status and next steps
+* CSS examples: what's left?
+* Improving the way we handle non-support for CSS examples
+* Style guidelines for CSS (and more?)
 
 ## 23 January 2018
 
