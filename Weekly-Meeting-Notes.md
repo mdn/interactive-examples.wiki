@@ -1,3 +1,8 @@
+## 13 February 2018
+
+* Standardise colour palette used in interactive examples to match https://schalkneethling.github.io/mdn-fiori/patterns/variables/#colours
+* You talking points go here :)
+
 ## 23 January 2018
 
 ### HTML prototype and user testing - Do we have a time schedule for this?
