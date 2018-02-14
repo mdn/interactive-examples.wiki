@@ -19,7 +19,7 @@
 ### Minutes
 
 * **Standardise colour palette**: yes, let's do it!
-* **HTML editor**: PR is open. We need to get it merged before we can do user testing. We should be in good shape to do user testing in the next sprint. Need to write a screener this week to start recruiting people. Should we block merging on a proper code review? We can ask Stephanie, Jon Petto and Alex Gibson, but they have other things to do. Let's ask them, and Will will have a look and see if it seems risky to merge without a review, just in case they can't get to it in time. Let's aim to merge this week or next week, so we can user test in the upcoming sprint. [Schalk ~ I have pinged all three in the PR for code review]
+* **HTML editor**: PR is open. We need to get it merged before we can do user testing. We should be in good shape to do user testing in the next sprint. Need to write a screener this week to start recruiting people. Should we block merging on a proper code review? We can ask Stephanie, Jon Petto and Alex Gibson, but they have other things to do. Let's ask them, and Will will have a look and see if it seems risky to merge without a review, just in case they can't get to it in time. Let's aim to merge this week or next week, so we can user test in the upcoming sprint.
 * **Code reviews**: getting dev review for Schalk is going to be an ongoing issue.
 * **CSS examples**: Will is going to assess where we are and how much is left.
 * **Improving the way we handle non-support for CSS examples**: Will will email a strawman to Schalk about how we might do this.
@@ -32,7 +32,7 @@
 * Schalk - Add mention about the colour palette to the CSS contribution docs
 * Will - review the HTML PR to check (1) it's good enough for user testing and (2) to assess the risk of merging without a proper dev review.
 * Kadir - write a screener for the HTML editor user testing
-* Schalk - ask devs to review the HTML editor PR
+* Schalk - ask devs to review the HTML editor PR [Schalk ~ I have pinged all three in the PR for code review]
 * Will - assess how much work is left for the CSS examples
 * Will - write a strawman for how to handle non-support of CSS properties/values/things
 * Schalk - make sure our contribution docs link to style guidelines, editor configs
