@@ -6,7 +6,30 @@
 
 ### Minutes
 
+Discussed the [results doc](https://docs.google.com/document/d/16Mh8wE4-MkmuLODnauYRoZJJfXQzIyQIIGxtKBuHXrE/edit?ts=5a9e5de8). What changes do we want to make to the HTML editor, based on the tests?
+* Make the output section more obvious: add a legend, maybe some styling (border, box-shadow?).
+* Be careful writing the content, to make it clear what the output is and how to interact with it.
+* We can use explanatory text in the output window, as we already do for CSS, but be careful not to lean on it too much, because it's not localizable.
+* Enable users to switch auto-update off? Not for the first version, but monitor feedback to see if enough people dislike auto-update.
+
+Next steps:
+* Q2 planning: let's plan to go ahead with the HTML editor in Q2.
+* Schalk: take the next sprint to solidify the editor, before we add any new features to it. Once this is done we can update the HTML editor with the changes from user testing.
+* Kadir: ask Julia for UX review, especially around the findings from user tests.
+* Will: plan content for HTML examples. We're not actually blocked on this. However there probably won't be time to do this in the next sprint, because Paris. But let's discuss in Paris.
+* When we are ready to put it into production, include a feedback mechanism.
+
+In Paris:
+* Schedule discussion of HTML example writing planning 
+* Schedule discussion of Web API work
+
 ### Actions
+
+Will: write US for planning HTML content work
+Schalk: write US for solidifying editors
+Kadir: ask Julia for UX review
+Will: schedule discussions for Paris
+Will: publish outcomes doc to Discourse
 
 ## 13 February 2018
 
