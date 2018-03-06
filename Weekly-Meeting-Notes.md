@@ -25,11 +25,11 @@ In Paris:
 
 ### Actions
 
-Will: write US for planning HTML content work
-Schalk: write US for solidifying editors
-Kadir: ask Julia for UX review
-Will: schedule discussions for Paris
-Will: publish outcomes doc to Discourse
+* Will: write US for planning HTML content work
+* Schalk: write US for solidifying editors
+* Kadir: ask Julia for UX review
+* Will: schedule discussions for Paris
+* Will: publish outcomes doc to Discourse
 
 ## 13 February 2018
 
