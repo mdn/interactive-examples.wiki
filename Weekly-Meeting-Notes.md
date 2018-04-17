@@ -1,3 +1,13 @@
+## 17 April 2018
+
+### Minutes
+
+https://github.com/mdn/interactive-examples/issues/706. This is a blocker for deployment of HTML examples (but not for writing them). The issue with links is fairly easy to fix, the issue with CSS less so. Schalk: we could use Shadow DOM to contain the CSS to the output. However, browser support is not there yet. Conclusion: researching a fix for this should be an item in the next sprint.
+
+We have written a few HTML interactive examples, so have a bit of experience of what it's like to write them and what works. Let's plan to write some more in the next sprint. Let's write a Discourse post and file some GH issues, as we did for CSS. We could also make HTML examples a sprint goal for the team.
+
+Also discussed the issue about CSS properties that aren't well supported. It's still on Will to write up some proposal for how we could handle this. We still need to do this, but it is a lower priority than getting HTML examples written.
+
 ## 6 March 2018
 
 ### Agenda
