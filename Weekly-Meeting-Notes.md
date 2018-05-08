@@ -1,3 +1,11 @@
+## 8 May 2018
+
+### Minutes
+
+Schalk's made a lot of progress with https://github.com/mdn/interactive-examples/issues/706. We're now using Shadow DOM for Chrome and it's working effectively to isolate the effects of the CSS in the examples. Firefox (and Edge) don't support Shadow DOM, so the plan is to use the [ShadyCSS polyfill](https://github.com/webcomponents/shadycss) here. However, this isn't working. Schalk is trying to get help. If this approach isn't successful, he'll investigate parsing the CSS (possibly using [css-tree](https://www.npmjs.com/package/css-tree)). If that approach isn't promising we can probably live with this issue in Firefox and Edge. Firefox intends to add support for Shadow DOM in 63 (release date [mid-October](https://wiki.mozilla.org/Release_Management/Calendar#Future_branch_dates)). Alternatively we could use a worker and create a document there, then add it in an iframe. But this would add a lot of moving parts to the editor and we would very much like to avoid it.
+
+The [`.output` selector doesn't work any more with Shadow DOM](https://github.com/mdn/interactive-examples/issues/881). We agreed that it would be best just to reinstate it, rather than make example authors include it in the example markup. The fix should be simple.
+
 ## 17 April 2018
 
 ### Minutes
