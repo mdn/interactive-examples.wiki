@@ -26,6 +26,21 @@
     * start thinking about prototype Web API editor
     * start thinking about handling unsupported CSS properties
 
+### Minutes
+
+#### Background images (https://github.com/mdn/interactive-examples/pull/800#issuecomment-399287984)
+
+* we should have a build step to squash images: https://github.com/mdn/interactive-examples/issues/995
+* we discussed three issues:
+    1. it's confusing when the HTML implies that interaction  (e.g. selecting a pet) will cause the image to change
+    2. the images are distracting in themselves: https://github.com/mdn/interactive-examples/issues/996
+    3. the attribution footers are distracting and add cruft: if we want to use unsplash, we should attribute. We should consider using just CC0/public domain with no expectation of attribution: https://github.com/mdn/interactive-examples/issues/997
+
+#### Next sprint
+
+* for content, JS and HTML examples are both good candidates. Will will write user stories for these.
+* for dev, possibly exploration of the CSS editor and Web API editor work are good candidates. Schalk and Will will write user stories for these. We're not sure yet which other priorities Schalk has for the next sprint.
+
 ## 8 May 2018
 
 ### Minutes
