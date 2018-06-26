@@ -1,3 +1,31 @@
+## 26 June 2018
+
+### Agenda
+
+* HTML pages status
+    * we deployed to MDN all the HTML examples that have been written
+    * there are a few stragglers: 7 elements, and max 24 attributes. We should finish these.
+    * the [font-face bug](https://github.com/mdn/interactive-examples/issues/887) is outstanding, as is the [linking bug](https://github.com/mdn/interactive-examples/issues/946).
+    * I would like to discuss this comment: https://github.com/mdn/interactive-examples/pull/800#issuecomment-399287984
+
+* Web API examples status
+    * Will has drafted a proposal and sent it out for feedback: https://docs.google.com/document/d/1rHSMMyM4RSFjttXvWLwaqWDQiVzPlAQRqnchhLfp0tg/edit#
+
+* CSS examples: handling unsupported properties
+    * Will has drafted a thing for Schalk to look at
+
+#### Sprint planning
+
+* possible content items:
+    * finish the HTML examples (~10 days)
+    * write the JS String examples that were missed (~5 days)
+    * we're probably not ready to write any Web API ones
+
+* possible dev items:
+    * fix outstanding HTML item issues
+    * start thinking about prototype Web API editor
+    * start thinking about handling unsupported CSS properties
+
 ## 8 May 2018
 
 ### Minutes
