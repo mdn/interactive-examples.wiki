@@ -1,3 +1,12 @@
+## 7 August 2018
+
+### Agenda
+
+Schalk focus areas for next sprint
+
+* [Continued] CSS Examples: Handle scenario where one property value is not supported - I created a proposal for another possible option for how to handle this, see my comment here https://app.zenhub.com/workspace/o/mdn/interactive-examples/issues/441#issuecomment-409528534
+* Exploratory work on Web API editor
+
 ## 26 June 2018
 
 ### Agenda
