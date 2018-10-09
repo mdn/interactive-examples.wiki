@@ -1,3 +1,30 @@
+## 9 October 2018
+
+### Current status
+
+Current status: about to merge Web API editor branch. Will will do some testing today, then Schalk should be able to merge it the next day if it looks good. No reason to expect it won't look good.
+
+Currently the example has to explicitly get the shadow DOM root. This is a blocker probably even for user testing. Schalk is investigating a fix.
+
+### Using a third party editor?
+
+Discussed using a different implementation for the editor (e.g. Codepen/Dabblet). The motivation for this is the concern that we will spend too much time maintaining the interactive examples editor, especially for the Web API version, when a similar implementation already exists.
+
+Schalk: embedding a third-party editor will probably hurt performance. Conclusion: Schalk will do some quick (timeboxed to 1 day) performance testing comparing: (1) embedding our implementation and (2) embedding Codepen. If Codepen is much slower we will stop having this conversation for the time being at least.
+
+It's not clear how this will interact with the plan to inline the editor.
+
+Other concerns with using a third-party editor are (1) does it have to be open source? and (2) how can we keep the same (or a similar) contribution model?
+
+### Complexity concerns for the WebAPI editor
+
+Will: the WebAPI editor UI is big and complex, much more so than the other editors. It's a real concern that this will not be a good experience at the tops of the pages. Could we just show the code, then expand into the editor with a button? Obvisouly this is a lot easier with an inline editor than using an iframe. Let's consider this in user testing.
+
+### User testing
+
+Will will bring this up with Shili today.
+
+
 ## 7 August 2018
 
 ### Agenda
