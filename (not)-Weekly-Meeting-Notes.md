@@ -1,3 +1,24 @@
+## 27 November 2018
+
+CodePen have a demo to show us! We would like to see it but also to have a demo to play with. Next week is a bad time for a call with them though. Let's ask if they can do it this week, and if not we could try during the All-Hands or even the week after. Or if all that fails Schalk could talk to them of course.
+
+One concern about the feature as proposed:
+
+> you can wrap code blocks you already have in <pre><code> tags in a <div> that will progressively enhance them up to Embeds that will render the code and all that. You'll have a lot of control over the size, style, code you're passing in, etc. 
+
+We would probably like to have a model where just the JS is visible on page load, with a button that turns it into an embed. 2 reasons:
+
+* possibly better UX that way: simpler for people who don't care to interact with the example
+* probably better performance to defer the CodePen stuff until someone actually asks for it, than to ask everyone to pay the cost whether they want it or not.
+
+It would probably be quite easy for them to add this. So let's see what the demo is like and ask for changes if we think we need them. That's what demos are for.
+
+Sprint planning: we can move ahead with a plan to get the interactive example source into the Wiki pages. Current proposal is to publish it as an npm package, and it seems like a good idea to follow the BCD structure for addressing things. It would also be good for the source to be "CodePen agnostic" - i.e. without any CodePen-specific CSS classes or anything like that, so others could access the examples too.
+
+Will to:
+* email Chris to suggest possible times to call
+* file a user story/issue for npm packaging.
+
 ## 9 October 2018
 
 ### Current status
