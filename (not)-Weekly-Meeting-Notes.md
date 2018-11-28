@@ -1,6 +1,6 @@
 ## 27 November 2018
 
-Schalk spent last sprint investigating there are likely be any big technical problems with embedding CodePens on MDN: https://github.com/mdn/interactive-examples/issues/1228. The outcome seems to be: not as far as he can tell.
+Schalk spent last sprint investigating if there are likely be any big technical problems with embedding CodePens on MDN: https://github.com/mdn/interactive-examples/issues/1228. The outcome seems to be: not as far as he can tell.
 
 CodePen have a demo to show us! They asked if we want to schedule a video call to walk through it. We do, but we would also like to get our hands on the demo so we can try it out. Next week is a bad time for a call with them though. Let's ask if they can do it this week, and if not we could try during the All-Hands or even the week after. Or if all that fails Schalk could talk to them of course.
 
