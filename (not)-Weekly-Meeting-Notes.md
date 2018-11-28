@@ -4,7 +4,8 @@ CodePen have a demo to show us! We would like to see it but also to have a demo 
 
 One concern about the feature as proposed:
 
-> you can wrap code blocks you already have in <pre><code> tags in a <div> that will progressively enhance them up to Embeds that will render the code and all that. You'll have a lot of control over the size, style, code you're passing in, etc. 
+> you can wrap code blocks you already have in \<pre>\<code> tags in a \<div> that will progressively enhance them up to Embeds that will render the code and all that. You'll have a lot of control over the size, style, code you're passing in, etc. 
+
 
 We would probably like to have a model where just the JS is visible on page load, with a button that turns it into an embed. 2 reasons:
 
