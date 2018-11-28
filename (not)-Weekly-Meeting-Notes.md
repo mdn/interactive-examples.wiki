@@ -18,7 +18,7 @@ Sprint planning: we can move ahead with a plan to get the interactive example so
 
 Will to:
 * email Chris to suggest possible times to call
-* file a user story/issue for npm packaging.
+* file a user story/issue for npm packaging -> https://github.com/mdn/interactive-examples/issues/1244
 
 ## 9 October 2018
 
