@@ -1,3 +1,20 @@
+## 8 January 2019
+
+### Work for the next sprint:
+
+* Will: write up overall plan for integrating CodePen embeds:
+  * proposed UX
+  * changes needed in Kuma
+  * possible changes needed in KumaScript
+  * changes needed in the way interactive examples are built and delivered
+  * identify main milestones
+
+* Schalk (subject to availability): start work on the Kuma changes needed to integrate CodePen embed. Will and Schalk will draft a user story for this over the next couple of days.
+
+### Open questions
+
+* inlining interactive examples. Who is working on it and who is leading the project? Are we going ahead with it? If so it has major implications for the way we build and deliver JS, CSS, HTML interactive examples. It seems likely that this will overlap with the way we plan to do this for Web API examples and CodePen, but we're missing a plan and overall design for this work.
+
 ## 27 November 2018
 
 Schalk spent last sprint investigating if there are likely be any big technical problems with embedding CodePens on MDN: https://github.com/mdn/interactive-examples/issues/1228. The outcome seems to be: not as far as he can tell.
