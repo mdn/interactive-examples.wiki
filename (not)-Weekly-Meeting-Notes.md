@@ -13,7 +13,7 @@
 
 ### Open questions
 
-* inlining interactive examples. Who is working on it and who is leading the project? Are we going ahead with it? If so it has major implications for the way we build and deliver JS, CSS, HTML interactive examples. It seems likely that this will overlap with the way we plan to do this for Web API examples and CodePen, but we're missing a plan and overall design for this work.
+* inlining interactive examples. Who is working on it and who is leading the project? Are we going ahead with it? What is its priority compared with other work? It has implications for the way we build and deliver JS, CSS, HTML interactive examples. It seems likely that this will overlap with the way we plan to do this for Web API examples and CodePen, but we're missing a plan and overall design for this work.
 
 ## 27 November 2018
 
