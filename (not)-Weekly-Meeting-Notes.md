@@ -1,3 +1,26 @@
+## 5 February 2019
+
+### CodePen embeds
+
+Last sprint Schalk delivered CodePen embeds on MDN -> work great.
+
+There are concerns about security (loading third party libraries) and about having the code on all pages.
+* security: assessment is ongoing.
+* having the code on all pages: unlikely to have a big impact on performance, and having it only on some pages is much harder to implement.
+
+We will not be having user testing of this feature in the next sprint, so the decision is: remove the CodePen integration for now, and add it back when we are ready for user testing.
+
+### interactive examples on mobile
+
+It's been requested that we stop showing interactive examples on mobile: https://bugzilla.mozilla.org/show_bug.cgi?id=1522937 due to performance concerns, and Schalk will work on this in the next sprint.
+
+This is difficult to do in a way that actually helps with performance. Decision: in the next sprint write two different versions of a page:
+
+* one that sets to iframe is display:none
+* one that removes the macro from the page
+
+Compare the performance of these with the current performance, and decide what to do next.
+
 ## 8 January 2019
 
 ### Work for the next sprint:
